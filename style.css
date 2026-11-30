@@ -1,0 +1,54 @@
+body{
+  background-color:pink;
+  font-family:Times New Roman, arial;
+}
+h1{
+  color: orange;
+  font-size: 60px;
+  
+}
+h2{
+  background-color: red;
+  color:pink;
+}
+.alert-box{
+  color:grey;
+  background-color:orange;
+  font-weight:bold;
+  border:2px dashed red;
+}
+.chill{
+  color: green;
+}
+
+
+.box{
+  height: 170px;
+  margin: 10px;
+  border:1px;
+  border-radius:1px;
+}
+.col1{
+  background-color:#F0F8FF
+}
+.col2{
+  background-color:#FFDAB9;
+}
+.col3{
+  background-color:#E6E6FA;
+}
+.col4{
+ background-color:#EEE8AA;
+}
+
+
+.intro{
+  margin:10px;
+}
+.box-model{
+    background-color: #D8BFD8;
+  width: 20%;
+  border: 5px dashed pink;
+  padding: 2px;
+  margin: 5px;
+}
